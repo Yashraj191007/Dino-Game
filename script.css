@@ -1,0 +1,58 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f0f0f0;
+  font-family: Arial, sans-serif;
+}
+
+.game-container {
+  text-align: center;
+}
+
+#game {
+  position: relative;
+  width: 600px;
+  height: 200px;
+  background: #fff;
+  border: 2px solid #333;
+  overflow: hidden;
+  margin: 20px auto;
+}
+
+#dino {
+  position: absolute;
+  bottom: 0;
+  left: 50px;
+  width: 60px;
+  height: 60px;
+}
+
+#obstacle {
+  position: absolute;
+  bottom: 0;
+  right: -40px; /* start off-screen */
+  width: 40px;
+  height: 60px;
+}
+
+#score {
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+#restart {
+  margin-top: 10px;
+  padding: 8px 16px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  background: #4caf50;
+  color: white;
+  cursor: pointer;
+}
+
+#restart:hover {
+  background: #45a049;
+}
